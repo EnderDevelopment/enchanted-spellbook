@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "ritual:spellbook"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "BGB",
+      "GDG",
+      "BGB"
+    ],
+    "key": {
+      "B": { "item": "minecraft:book" },
+      "G": { "item": "minecraft:gunpowder" },
+      "D": { "item": "minecraft:diamond" }
+    },
+    "unlock": [
+      {
+        "context": "PlayerInWater",
+        "conditions": []
+      }
+    ],
+    "result": {
+      "item": "ritual:spellbook"
+    }
+  }
+}
